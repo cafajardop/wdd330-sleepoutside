@@ -1,4 +1,4 @@
-import { getLocalStorage, setLocalStorage, loadHeaderFooter, getParam } from './utils.mjs';
+import { getLocalStorage, setLocalStorage, loadHeaderFooter, getParam, alertMessage } from './utils.mjs';
 import ProductData from './ProductData.mjs';
 
 loadHeaderFooter();
@@ -32,6 +32,7 @@ function addProductToCart(product) {
 async function addToCartHandler(e) {
   const product = await dataSource.findProductById(e.target.dataset.id);
   addProductToCart(product);
+  alertMessage(`${product.Name} added to cart!`, false);
 }
 
 async function renderProductDetail() {
