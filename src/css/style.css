@@ -90,7 +90,7 @@ p {
   margin-top: -1.3em;
 }
 
-.logo--square > div {
+.logo--square>div {
   margin-top: -1.7em;
 }
 
@@ -230,8 +230,6 @@ button {
   font-size: 1em;
 }
 
-/* End product list card */
-
 .product-detail {
   padding: 1em;
   max-width: 500px;
@@ -242,7 +240,6 @@ button {
   width: 100%;
 }
 
-/* Start cart list card styles */
 .cart-card {
   display: grid;
   grid-template-columns: 25% auto 15% 2rem;
@@ -324,4 +321,79 @@ button {
 footer {
   font-size: var(--small-font);
   padding: 1em;
+}
+
+/* Alert message styles */
+.alert {
+  background-color: var(--primary-color);
+  color: var(--dark-grey);
+  padding: 0.75rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.alert p {
+  margin: 0;
+  padding: 0;
+}
+
+.alert span {
+  cursor: pointer;
+  font-weight: bold;
+  padding-left: 1rem;
+}
+
+/* Checkout form styles */
+.checkout {
+  padding: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+
+.checkout fieldset {
+  border: 1px solid var(--light-grey);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.checkout legend {
+  padding: 0 0.5rem;
+  font-weight: bold;
+}
+
+.checkout label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.75rem;
+  font-size: var(--small-font);
+}
+
+.checkout input {
+  padding: 0.4rem;
+  font-size: var(--font-base);
+  border: 1px solid var(--light-grey);
+  margin-top: 0.25rem;
+}
+
+.order-total {
+  font-size: var(--large-font);
+  font-weight: bold;
+  text-align: right;
+  padding: 0.5rem 0;
+}
+
+.checkout-success {
+  padding: 2rem;
+  text-align: center;
+}
+
+.checkout-success a {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5em 2em;
+  background-color: var(--secondary-color);
+  color: white;
+  text-decoration: none;
 }
