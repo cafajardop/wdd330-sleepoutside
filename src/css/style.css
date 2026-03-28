@@ -289,6 +289,18 @@ button {
   justify-content: center;
 }
 
+.checkout-button {
+  display: block;
+  width: fit-content;
+  margin: 1rem auto;
+  padding: 0.5em 2em;
+  background-color: var(--secondary-color);
+  color: white;
+  text-decoration: none;
+  font-size: var(--large-font);
+  text-align: center;
+}
+
 .cart-empty {
   list-style: none;
   padding: 1em;
